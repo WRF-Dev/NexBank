@@ -32,15 +32,15 @@ Interface
 
 O projeto utiliza uma interface textual no terminal, com elementos visuais, cores ANSI e organização de informações para proporcionar uma experiência de utilização mais agradável.
 
-Como executar
+## Como executar
 
 1. Clone o repositório:
 
 git clone https://github.com/WRF-Dev/NexBank.git
 
-2. Acesse o diretório:
+2. Acesse o diretório da versão atual:
 
-cd NexBank
+cd NexBank/V1
 
 3. Execute o arquivo principal:
 
